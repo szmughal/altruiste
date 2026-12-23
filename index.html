@@ -3,386 +3,376 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Altruiste — Pure Care for Every Home | FLORA White Phenyl Karachi</title>
-  <meta name="description" content="Altruiste is a Karachi-based FMCG consumer care company crafting FLORA White Phenyl (Rose Fragrance) and expanding into Skincare and Baby Care across Pakistan." />
+  <title>Altruiste — Flora White Phenyl | Editorial Home Care Store</title>
+  <meta name="description" content="Altruiste — Pure care for every home. Shop Flora White Phenyl (Rose Fragrance) in 500 ml, 1 Liter, and 2.75 Liters across Karachi." />
   <link rel="icon" type="image/png" href="assets/altruiste-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- NAVBAR -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand-link" aria-label="Altruiste Home">
-        <img src="assets/altruiste-logo.png" alt="Altruiste Logo" class="nav-logo" />
+  <!-- Subtle Tactile Film Grain (Alma Residence signature) -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Custom Right-Edge Scroll Progress Rail -->
+  <div class="sbar" aria-hidden="true">
+    <div class="sbar__thumb" id="sbarThumb"></div>
+  </div>
+
+  <!-- FLOATING HEADER (Transparent white over hero -> Frosted alabaster on scroll) -->
+  <header class="hdr is-media" id="siteHeader">
+    <div class="hdr__inner">
+      <a href="#top" class="hdr__brand" aria-label="Altruiste Home">
+        <img src="assets/altruiste-logo-white.png" alt="Altruiste" class="logo-img logo-light" />
+        <img src="assets/altruiste-logo.png" alt="Altruiste" class="logo-img logo-dark" />
       </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#products">FLORA Range</a>
-        <a href="#results">Cleaning Results</a>
-        <a href="#roadmap">Vision</a>
+
+      <nav class="hdr__nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#collection">Collection</a>
+        <a href="#spaces">Spaces</a>
+        <a href="#next-chapter">Future lines</a>
         <a href="#wholesale">Wholesale</a>
-        <a href="#team">Leadership</a>
         <a href="#contact">Contact</a>
       </nav>
-      <div class="nav-actions">
-        <a href="https://wa.me/923333415230?text=Assalam%20o%20Alaikum%20Altruiste%2C%20I%20would%20like%20to%20inquire%20about%20FLORA%20White%20Phenyl." target="_blank" rel="noopener" class="btn btn-gold btn-sm">Order on WhatsApp</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-          <span></span><span></span><span></span>
+
+      <div class="hdr__actions">
+        <a href="tel:+923333415230" class="hdr__tel hide-sm" aria-label="Call Altruiste 0333-3415230">0333-3415230</a>
+        <button type="button" class="btn btn--light" id="openCartBtn" aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-num" id="cartCount" aria-live="polite">0</span>
+        </button>
+        <a href="#collection" class="btn btn--cta hide-sm">Shop now</a>
+        <button type="button" class="burger" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero" id="top">
-    <div class="hero-glow"></div>
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <div class="eyebrow">
-          <span class="dot"></span>
-          Made in Karachi, Pakistan &nbsp;•&nbsp; Altruiste Consumer Care
-        </div>
-        <h1>Pure Care for <span class="gold-text">Every Home</span></h1>
-        <p class="hero-lead">
-          Discover <strong>FLORA White Phenyl</strong> with extra long-lasting <strong>Rose Fragrance</strong>—crafted in Karachi for spotless, fresh, and hygienic floors at honest everyday prices.
-        </p>
-        <div class="hero-cta">
-          <a href="#products" class="btn btn-gold">Explore FLORA Range</a>
-          <a href="#wholesale" class="btn btn-outline-light">Become a Distributor</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat">
-            <span class="stat-val">3 Sizes</span>
-            <span class="stat-lbl">500ml · 1L · 2.75L</span>
-          </div>
-          <div class="stat">
-            <span class="stat-val">Rs. 100</span>
-            <span class="stat-lbl">Starting Retail Price</span>
-          </div>
-          <div class="stat">
-            <span class="stat-val">Karachi</span>
-            <span class="stat-lbl">Local Direct Supply</span>
-          </div>
-        </div>
+  <main id="main-content">
+    <!-- 1. FULL-BLEED ARCHITECTURAL HERO (100svh) -->
+    <section class="phero" id="top">
+      <div class="phero__bg">
+        <img src="assets/flora-lineup-real.jpg" alt="Flora White Phenyl 500 ml, 1 Liter, and 2.75 Liters collection with real stickers" class="phero__img" />
       </div>
+      <div class="phero__scrim" aria-hidden="true"></div>
 
-      <div class="hero-visual">
-        <div class="hero-card">
-          <img src="assets/flora-lineup.jpg" alt="FLORA White Phenyl 500ml, 1L, and 2.75L Bottles" />
-          <div class="hero-badge">
-            <span class="badge-top">FLAGSHIP LINE</span>
-            <span class="badge-main">FLORA Rose Fragrance</span>
-          </div>
+      <div class="phero__content">
+        <div class="phero__left">
+          <p class="t-small phero__kicker">Home care · Rose fragrance · Karachi</p>
+          <h1 class="t-display phero__title">Flora Phenyl</h1>
+        </div>
+        <div class="phero__right">
+          <a href="#collection" class="btn btn--light">Explore collection ↗</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="container about-grid">
-      <div class="about-brand-panel">
-        <img src="assets/altruiste-logo.png" alt="Altruiste Corporate Emblem" class="about-logo" />
-        <div class="about-pill-row">
-          <span>Home Care</span>
-          <span>Skincare</span>
-          <span>Baby Care</span>
-        </div>
-      </div>
-      <div class="about-text">
-        <span class="section-tag">ABOUT ALTRUISTE</span>
-        <h2>Built on Trust, Hygiene &amp; Everyday Affordability</h2>
-        <p>
-          Headquartered in <strong>Federal B Area, Karachi</strong>, <strong>Altruiste</strong> is a modern Pakistani FMCG company dedicated to bringing dependable, high-quality everyday care to every household.
-        </p>
-        <p>
-          Beginning with our flagship household cleaner <strong>FLORA White Phenyl</strong>, we combine reliable formulations, refreshing Rose fragrance, and competitive wholesale economics so retailers, schools, offices, and families get genuine value in every bottle.
-        </p>
-        <div class="pillar-grid">
-          <div class="pillar">
-            <div class="pillar-icon">✦</div>
-            <div>
-              <h4>Extra Cleaning Power</h4>
-              <p>Leaves marble, ceramic, and tiled floors spotless and bright.</p>
-            </div>
+    <!-- 2. EDITORIAL E-COMMERCE COLLECTION (Quiet Gallery Grid on #EDEAE4) -->
+    <section class="collection" id="collection">
+      <div class="wrap">
+        <div class="col-head reveal">
+          <div>
+            <p class="t-small mute">Altruiste online store</p>
+            <h2 class="t-h2">The Flora<br /><span class="mute-lg">collection</span></h2>
           </div>
-          <div class="pillar">
-            <div class="pillar-icon">✿</div>
-            <div>
-              <h4>Long-Lasting Rose</h4>
-              <p>Pleasant rose freshness that keeps rooms welcoming for hours.</p>
+
+          <div class="col-controls">
+            <div class="search-min" role="search">
+              <input type="search" id="searchInput" placeholder="Search packs..." aria-label="Search products" />
             </div>
-          </div>
-          <div class="pillar">
-            <div class="pillar-icon">★</div>
-            <div>
-              <h4>Honest Pricing</h4>
-              <p>Premium quality designed for everyday Pakistani households.</p>
+            <div class="cat-tabs" role="tablist" aria-label="Product categories">
+              <button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="tab-btn" data-category="home-care" role="tab" aria-selected="false">Home care</button>
+              <button type="button" class="tab-btn" data-category="bundles" role="tab" aria-selected="false">Bundles</button>
+              <button type="button" class="tab-btn" data-category="upcoming" role="tab" aria-selected="false">Skincare &amp; baby</button>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- PRODUCTS -->
-  <section class="section section-tinted" id="products">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-tag">FLAGSHIP PRODUCT LINE</span>
-        <h2>FLORA White Phenyl — Rose Fragrance</h2>
-        <p>Available in three convenient household and institutional pack sizes across Karachi.</p>
-      </div>
-
-      <div class="product-grid">
-        <!-- 500 ML -->
-        <article class="product-card">
-          <div class="p-tag">Value Pack</div>
-          <div class="p-size">500 ml</div>
-          <div class="p-urdu">500 ملی لیٹر</div>
-          <div class="p-price">Rs. 100<span>/-</span></div>
-          <p class="p-desc">Compact daily-use pack ideal for small kitchens, bathrooms, and first-time buyers.</p>
-          <ul class="p-list">
-            <li>Extra Cleaning Power</li>
-            <li>Pleasant Long-Lasting Rose Fragrance</li>
-            <li>Waterproof Gloss-Laminated Label</li>
-          </ul>
-          <a href="https://wa.me/923333415230?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20order%20FLORA%20White%20Phenyl%20500ml%20(Rs.%20100)." target="_blank" rel="noopener" class="btn btn-teal btn-block">Order 500 ml on WhatsApp</a>
-        </article>
-
-        <!-- 1 LITER -->
-        <article class="product-card">
-          <div class="p-tag">Family Pack</div>
-          <div class="p-size">1 Liter</div>
-          <div class="p-urdu">1 لیٹر</div>
-          <div class="p-price">Rs. 150<span>/-</span></div>
-          <p class="p-desc">Our balanced everyday home bottle for living rooms, hallways, kitchens, and washrooms.</p>
-          <ul class="p-list">
-            <li>Extra Cleaning Power</li>
-            <li>Pleasant Long-Lasting Rose Fragrance</li>
-            <li>Ideal for Weekly Household Mopping</li>
-          </ul>
-          <a href="https://wa.me/923333415230?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20order%20FLORA%20White%20Phenyl%201%20Liter%20(Rs.%20150)." target="_blank" rel="noopener" class="btn btn-teal btn-block">Order 1 Liter on WhatsApp</a>
-        </article>
-
-        <!-- 2.75 LITERS -->
-        <article class="product-card product-featured">
-          <div class="p-tag p-tag-gold">Best Value • Family Pack</div>
-          <div class="p-size">2.75 Liters</div>
-          <div class="p-urdu">Approx. · 2.75 لیٹرز تقریباً</div>
-          <div class="p-price">Rs. 260<span>/-</span></div>
-          <p class="p-desc">Maximum savings for larger homes, schools, offices, and high-volume Karachi wholesalers.</p>
-          <ul class="p-list">
-            <li>Extra Cleaning Power &amp; Rose Freshness</li>
-            <li>Tamper-Evident Pull-Ring Red Cap</li>
-            <li>High-Margin Wholesale &amp; Retail Pack</li>
-          </ul>
-          <a href="https://wa.me/923333415230?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20order%20FLORA%20White%20Phenyl%202.75%20Liters%20(Rs.%20260)." target="_blank" rel="noopener" class="btn btn-gold btn-block">Order 2.75 Liters on WhatsApp</a>
-        </article>
-      </div>
-
-      <!-- Packaging Artwork Preview -->
-      <div class="label-showcase">
-        <div class="label-showcase-head">
-          <h3>Official Bilingual Packaging — FLORA 2.75 Liters Wrap</h3>
-          <span>English &amp; Urdu • Rose Fragrance • Made in Karachi</span>
+        <div class="product-grid" id="productGrid" aria-live="polite">
+          <!-- Populated dynamically by script.js -->
         </div>
-        <img src="assets/flora-label-2.75l.png" alt="FLORA White Phenyl 2.75L Official Packaging Label" />
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- REAL CLEANING RESULTS -->
-  <section class="section" id="results">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-tag">REAL CLEANING RESULTS</span>
-        <h2>Spotless Shine Across Every Room</h2>
-        <p>Formulated for floors, bathrooms, kitchens, and general household cleaning.</p>
+    <!-- 3. ALMA RESIDENCE 3-BEAT EDITORIAL VISUAL CADENCE (.pmedia) -->
+    <section class="pmedia" id="spaces">
+      <!-- Beat 1: Full-Bleed Edge-to-Edge Living Room -->
+      <figure class="pm pm--bleed reveal-curtain">
+        <img src="assets/living-room.jpg" alt="Spotless sunlit living room tiled floor" loading="lazy" />
+      </figure>
+
+      <!-- Beat 2: Asymmetric Right-Aligned Block (41.6% serene travertine negative space on left) -->
+      <div class="pm--right-wrap">
+        <div class="pm__aside reveal">
+          <p class="t-small mute">Real cleaning results</p>
+          <p class="t-body pm__note">
+            Extra cleaning power and long-lasting rose freshness formulated for marble, ceramic, and everyday Pakistani households.
+          </p>
+        </div>
+        <figure class="pm pm--right reveal-curtain">
+          <div class="frame">
+            <img src="assets/kitchen.jpg" alt="Grease-free gleaming modern kitchen floor" loading="lazy" />
+          </div>
+        </figure>
       </div>
 
-      <div class="results-grid">
-        <div class="result-card">
-          <img src="assets/living-room.jpg" alt="Shiny Living Room Tiled Floor" />
-          <div class="result-body">
-            <h3>Living Room &amp; Lounge</h3>
-            <p>Leaves marble and ceramic tiles spotless, bright, and gently scented with rose.</p>
+      <!-- Beat 3: Staggered Portrait Pair (Right column offset downward by 14vh) -->
+      <div class="pm--pair">
+        <figure class="frame reveal-curtain">
+          <img src="assets/bathroom.jpg" alt="Sparkling clean modern bathroom tiles" loading="lazy" />
+        </figure>
+        <figure class="frame pm--pair-offset reveal-curtain">
+          <img src="assets/flora-2.75l-real.jpg" alt="Flora White Phenyl 2.75 Liters bottle with real sticker" loading="lazy" class="bottle-fit" />
+        </figure>
+      </div>
+
+      <!-- Official Packaging Monograph Strip (Interactive Real Sticker Switcher) -->
+      <div class="wrap label-monograph reveal">
+        <div class="lm-head">
+          <div>
+            <p class="t-small mute">Official bilingual packaging (real print stickers)</p>
+            <p class="t-small mute" id="stickerSpecText">2.75 Liters approx. · 14.5" × 4.65" · Retail Rs. 260/-</p>
+          </div>
+          <div class="cat-tabs" role="tablist" aria-label="View real bottle stickers">
+            <button type="button" class="tab-btn active" data-sticker="2.75l" role="tab" aria-selected="true">2.75 Liters</button>
+            <button type="button" class="tab-btn" data-sticker="1l" role="tab" aria-selected="false">1 Liter</button>
+            <button type="button" class="tab-btn" data-sticker="500ml" role="tab" aria-selected="false">500 ml</button>
           </div>
         </div>
-        <div class="result-card">
-          <img src="assets/bathroom.jpg" alt="Sparkling Clean Bathroom Floor" />
-          <div class="result-body">
-            <h3>Bathroom &amp; Washroom</h3>
-            <p>Refreshes washroom tiles and drains for a clean, hygienic environment.</p>
-          </div>
+        <div class="frame">
+          <img id="realStickerImg" src="assets/sticker-2.75l.png" alt="Flora White Phenyl official English and Urdu gloss-laminated sticker" loading="lazy" />
         </div>
-        <div class="result-card">
-          <img src="assets/kitchen.jpg" alt="Grease-Free Shiny Kitchen Floor" />
-          <div class="result-body">
-            <h3>Kitchen Floor</h3>
-            <p>Cuts through daily kitchen floor messes to restore a crisp, gleaming finish.</p>
+      </div>
+    </section>
+
+    <!-- 4. WARM-PAPER CONVERSION CARD WITH 3-CARD FANNED STACK (.wend) -->
+    <section class="wend" id="wholesale">
+      <div class="wrap">
+        <div class="wend__card reveal">
+          <div class="wend__left">
+            <h2 class="t-h2">
+              Your home<br />could shine next<br />
+              <span class="mute-lg">try Flora<br />rose phenyl</span>
+            </h2>
+            <p class="t-body mute wend__sub">
+              Cash on delivery across Karachi. Free delivery on orders above Rs. 1,500, plus direct factory supply for retailers and distributors. Order &amp; wholesale desk: <a href="tel:+923333415230" class="inline-tel">0333-3415230</a>.
+            </p>
+            <div class="wend__btns">
+              <button type="button" class="btn btn--cta" id="wendAddBtn">Add 2.75L — Rs. 260 ↗</button>
+              <button type="button" class="btn btn--glass" id="openWholesaleBtn">Wholesale inquiry ↗</button>
+            </div>
+          </div>
+
+          <!-- 3-Image Stacked Photo Fan (-9deg, Center 1.06, +9deg) with REAL stickers -->
+          <div class="wend__fan" aria-hidden="true">
+            <div class="fan-card fan-left">
+              <img src="assets/flora-500ml-real.jpg" alt="" loading="lazy" />
+            </div>
+            <div class="fan-card fan-center">
+              <img src="assets/flora-2.75l-real.jpg" alt="" loading="lazy" />
+            </div>
+            <div class="fan-card fan-right">
+              <img src="assets/flora-1l-real.jpg" alt="" loading="lazy" />
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FUTURE ROADMAP -->
-  <section class="section section-dark" id="roadmap">
-    <div class="container">
-      <div class="section-head section-head-light">
-        <span class="section-tag tag-gold">OUR MULTI-CATEGORY VISION</span>
-        <h2>Growing Beyond Home Care</h2>
-        <p>Altruiste is building a trusted family of everyday care brands for Pakistani homes.</p>
+    <!-- 5. FULL-BLEED "NEXT CHAPTER" TEASER (.next — Skincare & Baby Care) -->
+    <section class="next" id="next-chapter">
+      <div class="next__bg">
+        <img src="assets/skincare-baby.jpg" alt="Altruiste Skincare and Baby Care upcoming lines" loading="lazy" />
+      </div>
+      <div class="next__scrim" aria-hidden="true"></div>
+      <div class="next__inner">
+        <div>
+          <p class="t-h2 next__label">Coming next</p>
+          <h2 class="t-display next__title">Skincare &amp; Baby</h2>
+        </div>
+        <button type="button" class="next__arrow" id="nextNotifyBtn" aria-label="Get notified about Skincare and Baby Care launch">
+          ↗
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. DARK MONOLITH FOOTER (.ftr, #0B0B0B) -->
+  <footer class="ftr" id="contact">
+    <div class="wrap">
+      <div class="ftr__statement reveal">
+        <h2 class="t-h2 ftr__lead">
+          Pure care for every home<br />
+          <span class="dark-mute">crafted in Karachi</span>
+        </h2>
       </div>
 
-      <div class="roadmap-grid">
-        <div class="road-card road-active">
-          <span class="road-status status-live">LIVE NOW</span>
-          <h3>01. Home Care</h3>
-          <p><strong>FLORA White Phenyl</strong> (Rose Fragrance) and essential household floor &amp; surface cleaners distributed across Karachi.</p>
-        </div>
-        <div class="road-card">
-          <span class="road-status">COMING SOON</span>
-          <h3>02. Skincare</h3>
-          <p>Gentle, botanical daily skincare formulations designed for Pakistani weather and everyday skin comfort.</p>
-        </div>
-        <div class="road-card">
-          <span class="road-status">FUTURE LINE</span>
-          <h3>03. Baby Care</h3>
-          <p>Mild, ultra-safe, nurturing baby care essentials crafted with parents' peace of mind at heart.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <div class="ftr__rule"></div>
 
-  <!-- WHOLESALE & KARACHI DISTRIBUTION -->
-  <section class="section section-tinted" id="wholesale">
-    <div class="container wholesale-grid">
-      <div class="wholesale-info">
-        <span class="section-tag">KARACHI WHOLESALE &amp; DISTRIBUTION</span>
-        <h2>Partner With Altruiste</h2>
-        <p>
-          We supply <strong>Karachi wholesalers, kiryana stores, supermarts, schools, and offices</strong> directly from our Federal B Area operations with reliable stock and strong retailer margins.
-        </p>
-        <ul class="wholesale-points">
-          <li><strong>Direct Factory Supply:</strong> Consistent stock in 500 ml, 1 Liter, and 2.75 Liters.</li>
-          <li><strong>Strong Retail Margins:</strong> Fast-moving price points (Rs. 100 / Rs. 150 / Rs. 260).</li>
-          <li><strong>Karachi Van Delivery:</strong> Quick dispatch across all major Karachi markets.</li>
-        </ul>
-      </div>
-
-      <form class="wholesale-form" id="wholesaleForm">
-        <h3>Request Wholesale Rates</h3>
-        <div class="form-group">
-          <label for="wName">Your Name / Shop Name</label>
-          <input type="text" id="wName" required placeholder="e.g., Al-Madina General Store" />
-        </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="wPhone">Phone / WhatsApp</label>
-            <input type="tel" id="wPhone" required placeholder="03XX-XXXXXXX" />
-          </div>
-          <div class="form-group">
-            <label for="wArea">Karachi Area</label>
-            <input type="text" id="wArea" required placeholder="e.g., Gulshan, FB Area, Jodia Bazaar" />
+      <div class="ftr__grid">
+        <div class="ftr__inquiry">
+          <p class="t-small dark-mute">Have an order or wholesale inquiry?</p>
+          <a href="mailto:info@altruisteco.com" class="ftr__mail">info@altruisteco.com</a>
+          <a href="tel:+923333415230" class="ftr__phone">0333-3415230</a>
+          <p class="t-body ftr__note">
+            Direct factory dispatch from Federal B Area, Karachi. Cash on delivery for homes and bulk rates for retailers.
+          </p>
+          <div class="ftr__btns">
+            <button type="button" class="btn btn--cta" id="ftrWholesaleBtn">Wholesale inquiry ↗</button>
+            <a href="https://wa.me/923333415230?text=Assalam%20o%20Alaikum%20Altruiste%2C%20I%20would%20like%20to%20order%20Flora%20White%20Phenyl." target="_blank" rel="noopener" class="btn btn--dark">WhatsApp · 0333-3415230 ↗</a>
           </div>
         </div>
-        <div class="form-group">
-          <label for="wPack">Interested Pack Size &amp; Quantity</label>
-          <select id="wPack">
-            <option value="Mixed Pack (500ml, 1L & 2.75L)">Mixed Pack (500 ml, 1L &amp; 2.75L)</option>
-            <option value="2.75 Liters Bulk Order">2.75 Liters (Rs. 260 MRP) — Bulk</option>
-            <option value="1 Liter Bulk Order">1 Liter (Rs. 150 MRP) — Bulk</option>
-            <option value="500 ml Bulk Order">500 ml (Rs. 100 MRP) — Bulk</option>
-          </select>
-        </div>
-        <button type="submit" class="btn btn-gold btn-block">Send Inquiry via WhatsApp</button>
-        <p class="form-note">Opens WhatsApp directly with our Sales Desk (0333-3415230).</p>
-      </form>
-    </div>
-  </section>
 
-  <!-- LEADERSHIP TEAM -->
-  <section class="section" id="team">
-    <div class="container">
-      <div class="section-head">
-        <span class="section-tag">LEADERSHIP &amp; SALES DESK</span>
-        <h2>Meet the Altruiste Team</h2>
-        <p>Reach out directly to our leadership and Karachi sales team.</p>
+        <div class="ftr__cols">
+          <div>
+            <p class="t-small dark-mute ftr__col-h">Pages</p>
+            <a href="#top">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#spaces">Spaces</a>
+            <a href="#next-chapter">Future lines</a>
+            <a href="#wholesale">Wholesale</a>
+          </div>
+          <div>
+            <p class="t-small dark-mute ftr__col-h">Categories</p>
+            <a href="#collection">Home care</a>
+            <a href="#collection">Value bundles</a>
+            <a href="#next-chapter">Skincare</a>
+            <a href="#next-chapter">Baby care</a>
+          </div>
+          <div>
+            <p class="t-small dark-mute ftr__col-h">Studio</p>
+            <p class="ftr__loc">Federal B Area,<br />Karachi, Pakistan</p>
+            <a href="tel:+923333415230">0333-3415230</a>
+            <p class="ftr__clock" id="karachiClock">Karachi · --:-- PKT</p>
+          </div>
+        </div>
       </div>
 
-      <div class="team-grid">
-        <div class="team-card">
-          <div class="team-avatar">SZ</div>
-          <h3>Saad Zafar</h3>
-          <div class="team-role">Chief Executive Officer (CEO)</div>
-          <a href="tel:+923333415230" class="team-contact">0333-3415230</a>
-          <a href="mailto:saad@altruisteco.com" class="team-contact">saad@altruisteco.com</a>
-        </div>
-        <div class="team-card">
-          <div class="team-avatar">NJ</div>
-          <h3>Nida Syed Jawwad</h3>
-          <div class="team-role">Director</div>
-          <a href="tel:+923333295219" class="team-contact">0333-3295219</a>
-          <a href="mailto:nida@altruisteco.com" class="team-contact">nida@altruisteco.com</a>
-        </div>
-        <div class="team-card">
-          <div class="team-avatar">JZ</div>
-          <h3>Jawwad Zafar</h3>
-          <div class="team-role">Marketing Director</div>
-          <a href="tel:+923333942496" class="team-contact">0333-3942496</a>
-          <a href="mailto:jawwad@altruisteco.com" class="team-contact">jawwad@altruisteco.com</a>
-        </div>
-        <div class="team-card">
-          <div class="team-avatar">AA</div>
-          <h3>Asif Ali</h3>
-          <div class="team-role">Sales Manager</div>
-          <a href="tel:+923142980521" class="team-contact">0314-2980521</a>
-          <a href="mailto:info@altruisteco.com" class="team-contact">info@altruisteco.com</a>
-        </div>
-      </div>
-    </div>
-  </section>
+      <!-- Edge-to-Edge Monumental Wordmark -->
+      <div class="ftr__wordmark" aria-hidden="true">Altruiste</div>
 
-  <!-- FOOTER / CONTACT -->
-  <footer class="footer" id="contact">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <img src="assets/altruiste-logo-white.png" alt="Altruiste Logo" class="footer-logo" />
-        <p>Pure Care for Every Home — Home Care, Skincare &amp; Baby Care from Karachi, Pakistan.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Quick Links</h4>
-        <a href="#about">About Altruiste</a>
-        <a href="#products">FLORA White Phenyl</a>
-        <a href="#roadmap">Future Vision</a>
-        <a href="#wholesale">Karachi Wholesale</a>
-      </div>
-      <div class="footer-col">
-        <h4>Head Office</h4>
-        <p>Federal B Area, Karachi, Pakistan</p>
-        <a href="tel:+923333415230">Phone: 0333-3415230</a>
-        <a href="mailto:info@altruisteco.com">Email: info@altruisteco.com</a>
-        <a href="https://www.altruisteco.com" target="_blank" rel="noopener">www.altruisteco.com</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container">
+      <div class="ftr__legal">
         <span>© 2026 Altruiste. All rights reserved.</span>
-        <span>Karachi, Pakistan</span>
+        <span>www.altruisteco.com · 0333-3415230 · Cash on delivery in Karachi</span>
       </div>
     </div>
   </footer>
 
-  <!-- FLOATING WHATSAPP -->
-  <a href="https://wa.me/923333415230?text=Assalam%20o%20Alaikum%20Altruiste%2C%20I%20would%20like%20information%20about%20FLORA%20White%20Phenyl." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
-    WhatsApp Order
-  </a>
+  <!-- SLIDE-OVER SHOPPING BAG DRAWER -->
+  <div class="backdrop" id="cartBackdrop" hidden></div>
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="drawer__head">
+      <h2 id="cartTitle">Shopping bag</h2>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close shopping bag">✕</button>
+    </div>
+    <div class="ship-bar">
+      <span id="freeShipText">Add Rs. 1,500 more for free Karachi delivery</span>
+      <div class="ship-track"><div class="ship-fill" id="freeShipFill"></div></div>
+    </div>
+    <div class="drawer__body" id="cartItems"></div>
+    <div class="drawer__foot" id="cartFooter" hidden>
+      <div class="sum-row"><span>Subtotal</span><strong id="cartSubtotal">Rs. 0</strong></div>
+      <div class="sum-row"><span>Karachi delivery</span><strong id="cartDelivery">Rs. 150</strong></div>
+      <div class="sum-row sum-total"><span>Total</span><strong id="cartTotal">Rs. 0</strong></div>
+      <button type="button" class="btn btn--cta btn--full" id="proceedCheckoutBtn">Proceed to checkout (COD) ↗</button>
+    </div>
+  </aside>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="backdrop" id="checkoutBackdrop" hidden></div>
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal__head">
+      <h2 id="checkoutTitle">Complete your Karachi order</h2>
+      <button type="button" class="close-btn" id="closeCheckoutBtn" aria-label="Close checkout">✕</button>
+    </div>
+    <div class="modal__body">
+      <form id="checkoutForm">
+        <div class="order-box" id="checkoutSummary"></div>
+        <div class="field"><label for="cName">Full name</label><input type="text" id="cName" required placeholder="Enter your full name" /></div>
+        <div class="field-row">
+          <div class="field"><label for="cPhone">Phone / WhatsApp</label><input type="tel" id="cPhone" required placeholder="03XX-XXXXXXX" /></div>
+          <div class="field">
+            <label for="cArea">Karachi area</label>
+            <select id="cArea" required>
+              <option value="Federal B Area">Federal B Area</option>
+              <option value="Gulshan-e-Iqbal">Gulshan-e-Iqbal</option>
+              <option value="North Nazimabad">North Nazimabad</option>
+              <option value="Gulistan-e-Johar">Gulistan-e-Johar</option>
+              <option value="PECHS / Bahadurabad">PECHS / Bahadurabad</option>
+              <option value="DHA / Clifton">DHA / Clifton</option>
+              <option value="Korangi / Landhi">Korangi / Landhi</option>
+              <option value="SITE / Saddar / Jodia Bazaar">SITE / Saddar / Jodia Bazaar</option>
+              <option value="Other Karachi Area">Other Karachi Area</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="cAddress">Delivery address</label><input type="text" id="cAddress" required placeholder="House/Flat #, Block, Street, Landmark" /></div>
+        <div class="field">
+          <label for="cPayment">Payment method</label>
+          <select id="cPayment">
+            <option value="Cash on Delivery (COD)">Cash on Delivery (COD)</option>
+            <option value="Bank Transfer / EasyPaisa / JazzCash">Bank Transfer / EasyPaisa / JazzCash</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--cta btn--full">Confirm order ↗</button>
+      </form>
+
+      <div class="order-done" id="orderSuccess" hidden>
+        <div class="done-mark">✓</div>
+        <h3>Order confirmed</h3>
+        <p class="mute">Reference: <strong id="orderIdDisplay"></strong></p>
+        <div class="order-box" id="orderReceipt"></div>
+        <a href="#" id="whatsappOrderLink" target="_blank" rel="noopener" class="btn btn--cta btn--full">Send confirmation on WhatsApp ↗</a>
+        <button type="button" class="btn btn--glass-dark btn--full" id="continueShopBtn" style="margin-top:10px;">Continue shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHOLESALE INQUIRY MODAL -->
+  <div class="backdrop" id="wholesaleBackdrop" hidden></div>
+  <div class="modal" id="wholesaleModal" role="dialog" aria-modal="true" aria-labelledby="wsTitle" hidden>
+    <div class="modal__head">
+      <h2 id="wsTitle">Karachi wholesale &amp; distribution</h2>
+      <button type="button" class="close-btn" id="closeWholesaleBtn" aria-label="Close wholesale form">✕</button>
+    </div>
+    <div class="modal__body">
+      <form id="wholesaleForm">
+        <p class="t-small mute" style="margin-bottom:14px;">Direct factory pricing for kiryana stores, supermarts, schools, offices, and distributors.</p>
+        <div class="field"><label for="wShop">Name / Shop name</label><input type="text" id="wShop" required placeholder="e.g., Bismillah Super Store" /></div>
+        <div class="field-row">
+          <div class="field"><label for="wPhone">Phone / WhatsApp</label><input type="tel" id="wPhone" required placeholder="03XX-XXXXXXX" /></div>
+          <div class="field"><label for="wArea">Karachi area</label><input type="text" id="wArea" required placeholder="e.g., Jodia Bazaar, FB Area" /></div>
+        </div>
+        <div class="field">
+          <label for="wQty">Estimated monthly quantity</label>
+          <select id="wQty">
+            <option value="20 - 50 Bottles">20 – 50 Bottles</option>
+            <option value="50 - 200 Bottles">50 – 200 Bottles</option>
+            <option value="200+ Bottles (Distributor)">200+ Bottles (Distributor)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--cta btn--full">Send inquiry via WhatsApp ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- QUICK VIEW MODAL -->
+  <div class="backdrop" id="qvBackdrop" hidden></div>
+  <div class="modal" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle" hidden>
+    <div class="modal__head">
+      <h2 id="qvTitle">Product details</h2>
+      <button type="button" class="close-btn" id="closeQvBtn" aria-label="Close product details">✕</button>
+    </div>
+    <div class="modal__body" id="qvBody"></div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="script.js"></script>
 </body>

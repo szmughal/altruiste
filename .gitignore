@@ -1,3 +1,5 @@
 .DS_Store
 Thumbs.db
 *.log
+apply_real_stickers.py
+design-system/
