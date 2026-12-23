@@ -28,14 +28,14 @@ const PRODUCTS = [
   {
     id: "flora-2.75l",
     name: "Flora White Phenyl — 2.75 Liters",
-    urdu: "فلورا وائٹ فینائل — 2.75 لیٹرز تقریباً",
+    urdu: "فلورا وائٹ فینائل — 2.75 لیٹرز",
     category: "home-care",
     badge: "Best seller",
     price: 260,
     image: "assets/flora-2.75l-real.jpg",
     cover: false,
     desc: "Flagship family pack with tamper-evident red cap and lasting rose freshness.",
-    details: "2.75 Liters approx. Maximum value for homes, schools, and offices in Karachi. Mfg: Dec 2026 | Exp: Dec 2029.",
+    details: "2.75 Liters. Maximum value for homes, schools, and offices in Karachi. Mfg: Dec 2026 | Exp: Dec 2029.",
     available: true,
   },
   {
@@ -74,7 +74,7 @@ const PRODUCTS = [
     image: "assets/bathroom.jpg",
     cover: true,
     desc: "Direct factory bundle of 4 × 2.75L bottles for shops, schools & offices.",
-    details: "Includes 4 × Flora 2.75 Liters Approx. delivered across Karachi.",
+    details: "Includes 4 × Flora 2.75 Liters delivered across Karachi.",
     available: true,
   },
   {
@@ -393,7 +393,7 @@ document.querySelectorAll(".tab-btn[data-category]").forEach((b) => {
 
 // Interactive Real Sticker Switcher (2.75L / 1L / 500ml)
 const STICKER_SPECS = {
-  "2.75l": { img: "assets/sticker-2.75l.png", text: '2.75 Liters approx. · 14.5" × 4.65" · Retail Rs. 260/-' },
+  "2.75l": { img: "assets/sticker-2.75l.png", text: '2.75 Liters · 14.5" × 4.65" · Retail Rs. 260/-' },
   "1l":    { img: "assets/sticker-1l.png",    text: '1 Liter · 10" × 3" · Retail Rs. 150/-' },
   "500ml": { img: "assets/sticker-500ml.png", text: '500 ml · 8.4" × 2.05" · Retail Rs. 100/-' },
 };
